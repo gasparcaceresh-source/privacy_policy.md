@@ -2,7 +2,7 @@
 
 **Última actualización:** 27 de Mayo de 2026
 
-DPOV Ingeniería y Mantención ("nosotros", "nuestro") opera la aplicación móvil RIC Flow Pro y su servicio automatizado de soporte vía WhatsApp. Esta política describe cómo recopilamos, usamos y protegemos su información.
+DPOV-Chile SpA ("nosotros", "nuestro") opera la aplicación móvil RIC Flow Pro y su servicio automatizado de soporte vía WhatsApp. Esta política describe cómo recopilamos, usamos y protegemos su información.
 
 ## 1. Información que Recopilamos
 Al utilizar nuestro servicio de WhatsApp y la aplicación móvil, podemos recopilar:
@@ -27,4 +27,4 @@ Los registros de telemetría y reportes de errores se utilizan para fines de ing
 
 ## 5. Contacto
 Para dudas sobre privacidad, soporte o gestión de datos, contáctenos en:
-* Correo electrónico: gasparheusser@gmail.com
+* Correo electrónico: contacto@ricflowpro.com
